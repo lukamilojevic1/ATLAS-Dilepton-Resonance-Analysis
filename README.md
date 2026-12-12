@@ -1,2 +1,70 @@
-ATLAS-Dilepton-Resonance-Analysis
-From Standard Model Z boson reconstruction to exploratory searches for high-mass Z′ resonances using ATLAS Open Data, CERN ROOT and statistical analysis.
+# ATLAS Dilepton Resonance Analysis
+
+*From Standard Model Z boson reconstruction to exploratory searches for high-mass Z′ resonances.*
+
+**Author:** Luka Milojević
+
+**Field:** Experimental Particle Physics
+
+**Project type:** Independent educational research project
+
+---
+
+## 1. Introduction
+
+This project explores experimental particle physics through the analysis of publicly available ATLAS Open Data.
+
+The central objective is to investigate dilepton invariant mass distributions, beginning with the reconstruction of the well-established Standard Model Z boson and subsequently extending the analysis to exploratory searches for hypothetical high-mass Z′ resonances.
+
+## 2. Research Objectives
+
+- Reconstruct the Z boson using dilepton collision events.
+- Investigate invariant mass distributions.
+- Study electron and muon final states.
+- Extend the analysis to the high-mass region.
+- Explore potential deviations from the expected background.
+- Investigate local and global statistical significance.
+- Evaluate the limitations and robustness of the analysis.
+
+## 3. Project Structure
+
+### Part I — Standard Model Z Boson Reconstruction
+
+- Theoretical background
+- Event selection
+- Invariant mass reconstruction
+- Histograms and statistical fitting
+- Results and physical interpretation
+
+### Part II — Exploratory Z′ Resonance Search
+
+- Physics beyond the Standard Model
+- High-mass dilepton event selection
+- Background modelling
+- Resonance search methods
+- Local and global significance
+- Robustness tests and limitations
+
+## 4. Computational Tools
+
+- CERN ROOT
+- C++
+- Python
+- ATLAS Open Data
+
+## 5. Scientific Integrity
+
+This project is an independent educational investigation based on publicly available ATLAS data and adapted analysis software. AI-assisted programming and documentation are used as supporting tools.
+
+Preliminary statistical deviations are not interpreted as evidence of a new particle without independent validation and a comprehensive treatment of uncertainties.
+
+This project is not an official ATLAS Collaboration analysis.
+
+## 6. References
+
+- [ATLAS Open Data](https://opendata.atlas.cern/)
+- [CERN ROOT](https://root.cern/)
+
+## 7. Project Status
+
+Currently under development. Analysis code, figures, numerical results and technical documentation will be added progressively.
