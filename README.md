@@ -28,7 +28,7 @@ The central objective is to investigate dilepton invariant mass distributions, b
 
 ## 3. Project Structure
 
-### Part I — Standard Model Z Boson Reconstruction
+### [Part I — Standard Model Z Boson Reconstruction](01-Z-Boson-Reconstruction/README.md)
 
 - Theoretical background
 - Event selection
@@ -36,7 +36,7 @@ The central objective is to investigate dilepton invariant mass distributions, b
 - Histograms and statistical fitting
 - Results and physical interpretation
 
-### Part II — Exploratory Z′ Resonance Search
+### Part II — Exploratory Z′ Resonance Search (planned repository section)
 
 - Physics beyond the Standard Model
 - High-mass dilepton event selection
@@ -64,6 +64,7 @@ This project is not an official ATLAS Collaboration analysis.
 
 - [ATLAS Open Data](https://opendata.atlas.cern/)
 - [CERN ROOT](https://root.cern/)
+- [Original ATLAS C++ analysis framework](https://github.com/atlas-outreach-data-tools/atlas-outreach-cpp-framework-13tev)
 
 ## 7. Project Status
 
