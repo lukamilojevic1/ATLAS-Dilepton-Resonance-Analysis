@@ -1,0 +1,30 @@
+# Part I — Z Boson Reconstruction
+
+## Research objective
+
+Reconstruct the Standard Model Z resonance in electron and muon pairs using ATLAS Open Data from proton–proton collisions at a centre-of-mass energy of 13 TeV.
+
+## Physics and analysis scope
+
+- Electroweak neutral-current interactions and dilepton final states.
+- Relativistic four-momentum and invariant mass reconstruction.
+- Lepton kinematics, event selection and comparison with Monte Carlo predictions.
+- Gaussian, Voigt and Monte Carlo template fits.
+- Electron–muon channel comparison and fit stability tests.
+
+## Repository contents
+
+- [Code](code/): analysis implementation (to be added).
+- [Figures](figures/): invariant-mass and kinematic distributions (to be added).
+
+## Status and limitations
+
+Preliminary educational results exist outside this repository. The source code and fit outputs must be archived and independently reproduced. Quoted fit uncertainties are statistical only; the stability tests do not constitute a complete systematic uncertainty evaluation. Fit quality must be assessed before interpreting mass estimates.
+
+This is an independent educational investigation, not an official ATLAS measurement.
+
+## Sources
+
+- [ATLAS Open Data](https://opendata.atlas.cern/)
+- [Original ATLAS C++ analysis framework](https://github.com/atlas-outreach-data-tools/atlas-outreach-cpp-framework-13tev)
+- [CERN ROOT](https://root.cern/)
