@@ -26,19 +26,18 @@ $$
 
 ## Evidence and limitations
 
-The supplied historical source snippets document a fixed-background global diagnostic and a multiscale scan over $500$–$3000\,\mathrm{GeV}$ with widths of $50$, $100$, $150$ and $200\,\mathrm{GeV}$. They explicitly omit per-toy background refitting, full detector/theory systematics and spurious-signal studies. The simplified $CL_s$ routine uses nominal counting expectations and flags incomplete signal samples. These limitations must remain visible.
+The archived historical source files document a fixed-background global diagnostic and a multiscale scan over $500$–$3000\,\mathrm{GeV}$ with widths of $50$, $100$, $150$ and $200\,\mathrm{GeV}$. They explicitly omit per-toy background refitting, full detector/theory systematics and spurious-signal studies. The simplified $CL_s$ routine uses nominal counting expectations and flags incomplete signal samples. These limitations must remain visible.
 
-The historical selection and statistical source files are now archived in [code/selection/historical](code/selection/historical/) and [code/statistics/historical](code/statistics/historical/). Ten historical CSV outputs are now archived in [results](results/README.md). Original ROOT inputs, graphical outputs and independent reruns remain outstanding. Historical conditional excess and counting-limit results are documented in the results chapter; no discovery or official exclusion is claimed. Part I's narrow mass-window selection must not be carried over unchanged.
+The historical selection and statistical source files are now archived in [code/selection/historical](code/selection/historical/) and [code/statistics/historical](code/statistics/historical/). Eleven historical CSV outputs, 16 original PNG figures and 38 original ROOT histogram files are archived. Six statistical procedures have been rerun using ROOT 6.40.06; nine CSV and ten PNG output pairs match exactly. Raw-event selection and candidate inspection have not been rerun. Historical conditional excess and counting-limit results are documented in the results chapter; no discovery or official exclusion is claimed. Part I's narrow mass-window selection must not be carried over unchanged.
 
 ## Repository organization
 
 - [code/selection](code/selection/README.md) — adapted high-mass selection, retaining original ATLAS class names for provenance
 - [code/statistics/historical](code/statistics/historical/) — original statistical macros
-- config — sample metadata and normalization
-- input-histograms — recovered ROOT inputs
-- results — historical numerical outputs
-- figures — historical plots
-- reproduced — separately generated validation outputs
+- [input-histograms](input-histograms/) — recovered ROOT inputs
+- [results](results/) — historical numerical outputs
+- [figures](figures/) — historical plots
+- [reproduced](reproduced/) — separately generated validation outputs
 
 See [Part I](../01-Z-Boson-Reconstruction/README.md) for the validated ordinary-Z histogram study.
 
@@ -48,3 +47,6 @@ See [Part I](../01-Z-Boson-Reconstruction/README.md) for the validated ordinary-
 - [Statistical methods](STATISTICS.md)
 
 - [Historical numerical results](results/README.md)
+
+- [Reproducibility and validation](VALIDATION.md)
+- [Scientific discussion and limitations](DISCUSSION.md)
