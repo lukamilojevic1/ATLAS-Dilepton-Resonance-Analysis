@@ -4,7 +4,7 @@
 
 The objective is to investigate how different descriptions of the reconstructed dilepton mass spectrum affect the fitted Z mass parameter. The figures and numerical outputs are from the supplied educational analysis of ATLAS Open Data at 13 TeV. This chapter documents those outputs, not a new fit performed during documentation. Three original template fit macros and their input histogram backup have now been recovered. See [execution instructions](code/fitting/README.md); the author executed all three macros and the text reports match the originals byte-for-byte (matching Git blob IDs). Gaussian and Voigt original commands remain missing.
 
-All quoted parameter uncertainties below are statistical fit errors only. The historical reference mass used in the supplied template analysis is 91.1876 GeV.
+All quoted parameter uncertainties below are statistical fit errors only. The historical reference mass used in the supplied template analysis is $91.1876\,\mathrm{GeV}$.
 
 ## 2. Gaussian approximation
 
@@ -47,11 +47,11 @@ $$
 V(m;M,\Gamma,\sigma)=\int_{-\infty}^{\infty} L(u;M,\Gamma)G(m-u;\sigma)\,du.
 $$
 
-In the supplied fit, the natural width was fixed at 2.495200 GeV. The reported detector-smearing parameter is 1.969658 ± 0.002321 GeV. This is an effective fitted parameter, not an independently calibrated detector resolution.
+In the supplied fit, the natural width was fixed at $\Gamma_Z=2.495200\,\mathrm{GeV}$. The reported detector-smearing parameter is $\sigma=(1.969658\pm0.002321)\,\mathrm{GeV}$. This is an effective fitted parameter, not an independently calibrated detector resolution.
 
 ![Voigt fit](figures/fit_Z_voigt.png)
 
-The fitted mass parameter is 91.007940 ± 0.003585 GeV and the reported chi-square per degree of freedom is 4526.949/9 = 502.994. Although the reported fit statistic is smaller than for the Gaussian fit, the model still describes the data poorly under the assumed uncertainties. The later [Voigt audit](VOIGT_AUDIT.md) reproduced the historical result using an exponentially tilted signal with constant background and bin averaging; the exact original source remains unknown. Radiative effects, acceptance and detector response are possible sources of mismodelling, not causes established by this study.
+The fitted mass parameter is $m_Z=(91.007940\pm0.003585)\,\mathrm{GeV}$ and the reported reduced chi-square is $\chi^2/\mathrm{ndf}=4526.949/9\simeq502.994$. Although the reported fit statistic is smaller than for the Gaussian fit, the model still describes the data poorly under the assumed uncertainties. The later [Voigt audit](VOIGT_AUDIT.md) reproduced the historical result using an exponentially tilted signal with constant background and bin averaging; the exact original source remains unknown. Radiative effects, acceptance and detector response are possible sources of mismodelling, not causes established by this study.
 
 ## 4. Shifted Monte Carlo template
 
@@ -71,7 +71,11 @@ The recovered macros evaluate TH1F::Interpolate at shifted bin centres and call 
 
 ![Combined Monte Carlo template fit](figures/fit_Z_template.png)
 
-The supplied output reports a shift of −0.005341 ± 0.001684 GeV. Adding it to 91.187600 GeV gives 91.182259 GeV. The fitted signal and background normalization factors are 0.976166 and 1.500000, respectively. The reported chi-square per degree of freedom is 156.283212/17 = 9.193130. The recovered [combined macro](code/fitting/fit_Z_template.C) sets the background scale bounds to 0.5–1.5, so the reported value reaches the upper bound. The electron-channel fit likewise reaches its upper bound of 5.0.
+The supplied output reports a shift of $\delta m=(-0.005341\pm0.001684)\,\mathrm{GeV}$. Adding it to the reference gives
+
+$
+m_Z^{\mathrm{template}}=91.187600-0.005341=91.182259\,\mathrm{GeV}.
+$ The fitted signal and background normalization factors are 0.976166 and 1.500000, respectively. The reported chi-square per degree of freedom is 156.283212/17 = 9.193130. The recovered [combined macro](code/fitting/fit_Z_template.C) sets the background scale bounds to 0.5–1.5, so the reported value reaches the upper bound. The electron-channel fit likewise reaches its upper bound of 5.0.
 
 ## 5. Electron and muon channels
 
@@ -79,14 +83,14 @@ The supplied output reports a shift of −0.005341 ± 0.001684 GeV. Adding it to
 
 ![Muon template fit](figures/fit_Z_mumu.png)
 
-| Channel | Mass parameter (GeV) | Statistical error (GeV) | Chi-square / ndf |
+| Channel | Mass parameter (GeV) | Statistical error (GeV) | χ² / ndf |
 | --- | ---: | ---: | ---: |
 | Electron pair | 91.169648 | 0.002695 | 255.366560/17 = 15.021562 |
 | Muon pair | 91.179221 | 0.002148 | 48.356340/17 = 2.844491 |
 
 ![Comparison of electron and muon channels](figures/fit_Z_kanali_poredjenje.png)
 
-The supplied channel comparison reports −0.009573 ± 0.003447 GeV (statistical only). The uncertainty is consistent with adding the two statistical errors in quadrature under an independence assumption:
+The supplied channel comparison reports $\Delta m=(-0.009573\pm0.003447)\,\mathrm{GeV}$ (statistical only). The uncertainty is consistent with adding the two statistical errors in quadrature under an independence assumption:
 
 $$
 \sigma_\Delta=\sqrt{\sigma_{ee}^2+\sigma_{\mu\mu}^2}.
@@ -107,7 +111,7 @@ The nominal stability analysis fixes the background to its scaled Monte Carlo pr
 | Electron pair | 91.167783 | 0.002686 | 325.616401/18 = 18.089800 |
 | Muon pair | 91.178390 | 0.002120 | 54.722401/18 = 3.040133 |
 
-The reported fixed-background channel difference is −0.010607 ± 0.003422 GeV. This alternative fit is useful as a sensitivity check, not a complete treatment of background uncertainty.
+The reported fixed-background channel difference is $\Delta m=(-0.010607\pm0.003422)\,\mathrm{GeV}$. This alternative fit is useful as a sensitivity check, not a complete treatment of background uncertainty.
 
 ## 7. Stability variations
 
