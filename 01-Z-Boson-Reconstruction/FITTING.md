@@ -175,3 +175,7 @@ Numerical values transcribed from supplied analysis logs: fit_Z_preliminarni_rez
 - [ATLAS Open Data](https://opendata.atlas.cern/) — educational collision datasets.
 
 Independent educational analysis; not an official ATLAS measurement.
+
+## Analytical fitting revision (v2)
+
+The original Gaussian and Voigt logs and figures remain archived unchanged. New project-specific implementations with documented fit windows, residual diagnostics, covariance reporting and range scans are available in [code/fitting](code/fitting/ANALYTIC_V2.md). They have not yet been executed or numerically validated; the historical values above are not v2 results.
