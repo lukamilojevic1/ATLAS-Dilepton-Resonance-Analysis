@@ -16,7 +16,7 @@ root -l -b -q '../code/fitting/fit_Z_stability.C'
 
 Run separately. The macros read the sample ROOT files from the working directory, the configuration from ../config/Files_base.txt, and write to ../reproduced/ rather than overwriting archived results.
 
-The template macros evaluate interpolated bin contents at bin centres, using ROOT histogram Fit with RS0 or RQS0. Combined signal includes Zee, Zmumu and Ztautau; individual channels use only the matching direct decay as signal. Luminosity is 10064 pb^-1. The combined background scale reached its upper bound of 1.5; the electron-channel background scale reached its upper bound of 5. These constraints and the poor goodness of fit limit interpretation. The displayed prediction errors are not a full uncertainty model for the fit. Numerical convergence alone is insufficient. The original Gaussian and Voigt commands are still missing.
+The template macros evaluate interpolated bin contents at bin centres, using ROOT histogram Fit with RS0 or RQS0. Combined signal includes $Z\to e^+e^-$, $Z\to\mu^+\mu^-$ and $Z\to\tau^+\tau^-$; individual channels use only the matching direct decay as signal. The integrated luminosity is $\mathcal L=10064\,\mathrm{pb}^{-1}$. The combined background scale reached its upper bound of 1.5; the electron-channel background scale reached its upper bound of 5. These constraints and the poor goodness of fit limit interpretation. The displayed prediction errors are not a full uncertainty model for the fit. Numerical convergence alone is insufficient. The original Gaussian and Voigt commands are still missing.
 
 Executed by the author; the three text reports match the archived originals byte-for-byte. See [validation](../../VALIDATION.md).
 
