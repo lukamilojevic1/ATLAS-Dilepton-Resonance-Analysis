@@ -4,6 +4,16 @@
 
 Investigate high-mass electron and muon pairs in ATLAS Open Data using an exploratory search for a hypothetical neutral resonance $Z^{\prime}$. This is an independent educational study, not a discovery or official ATLAS exclusion.
 
+## Physical motivation
+
+A hypothetical heavy neutral vector boson $Z^{\prime}$ can arise in extensions of the electroweak gauge sector. Its decay to an electron or muon pair motivates a search for a localized distortion of the high-mass dilepton spectrum above the Standard Model continuum. The project investigates this possibility without assuming that any observed excess is a new particle.
+
+$$
+q\bar q\to Z^{\prime}\to\ell^+\ell^-.
+$$
+
+[Read the theoretical foundations](THEORY.md): gauge extensions, fermion couplings, production, line shape, invariant mass and background.
+
 ## Analysis workflow
 
 1. Audit the high-mass event selection and sample normalization separately from Part I.
@@ -18,12 +28,12 @@ Investigate high-mass electron and muon pairs in ATLAS Open Data using an explor
 
 The supplied historical source snippets document a fixed-background global diagnostic and a multiscale scan over $500$–$3000\,\mathrm{GeV}$ with widths of $50$, $100$, $150$ and $200\,\mathrm{GeV}$. They explicitly omit per-toy background refitting, full detector/theory systematics and spurious-signal studies. The simplified $CL_s$ routine uses nominal counting expectations and flags incomplete signal samples. These limitations must remain visible.
 
-The original files and numerical results have not yet been archived or rerun in this repository. No quantitative excess or exclusion is asserted at this stage. Part I's narrow mass-window selection must not be carried over unchanged.
+The historical selection and statistical source files are now archived in [code/selection/historical](code/selection/historical/) and [code/statistics/historical](code/statistics/historical/). The numerical outputs and histogram inputs have not yet been recovered into this repository, and the analysis has not been rerun. No quantitative excess or exclusion is asserted at this stage. Part I's narrow mass-window selection must not be carried over unchanged.
 
-## Planned repository organization
+## Repository organization
 
-- code/selection — high-mass selection and upstream comparison
-- code/statistics — candidate inspection, background fits, local/global scans, robustness and $CL_s$
+- [code/selection](code/selection/README.md) — adapted high-mass selection, retaining original ATLAS class names for provenance
+- [code/statistics/historical](code/statistics/historical/) — original statistical macros
 - config — sample metadata and normalization
 - input-histograms — recovered ROOT inputs
 - results — historical numerical outputs
