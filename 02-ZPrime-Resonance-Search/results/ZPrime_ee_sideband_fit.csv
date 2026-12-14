@@ -1,0 +1,2 @@
+observed,fit3_status,fit4_status,fit5_status,background_fit3,background_fit4_nominal,background_fit5,envelope_low,envelope_high,nominal_fit_stat,nominal_local_p,p_envelope_low,p_envelope_high
+2,0,0,1,0.02090064449,0.02250360014,0.02250427286,0.02090064449,0.02250427286,0.02050679829,0.000249439177,0.0002153987998,0.0002494539789
