@@ -189,3 +189,9 @@ The Gaussian, Voigt and template fits will be compared in the results chapter. S
 5. [Real particle physics analysis by UK secondary school students using the ATLAS Open Data](https://doi.org/10.1140/epjp/s13360-024-05518-z), European Physical Journal Plus (2024).
 
 Independent educational project; not an official ATLAS measurement.
+
+## Leading-order Feynman diagram
+
+![Neutral-current Drell–Yan schematic](figures/feynman/drell_yan.svg)
+
+The diagram represents the parton-level process q qbar → Z/γ* → lepton pair. The photon and Z contributions are coherent amplitudes; the diagram is a schematic, not a collision event display. Fermion arrows indicate fermion-number flow.
