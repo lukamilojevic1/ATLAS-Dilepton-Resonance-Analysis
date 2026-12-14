@@ -41,3 +41,8 @@ The historical selection and statistical source files are now archived in [code/
 - reproduced — separately generated validation outputs
 
 See [Part I](../01-Z-Boson-Reconstruction/README.md) for the validated ordinary-Z histogram study.
+
+## Detailed analysis documentation
+
+- [Experimental methodology](METHODOLOGY.md)
+- [Statistical methods](STATISTICS.md)
