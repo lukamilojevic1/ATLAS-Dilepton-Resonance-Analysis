@@ -28,7 +28,7 @@ $$
 
 The supplied historical source snippets document a fixed-background global diagnostic and a multiscale scan over $500$–$3000\,\mathrm{GeV}$ with widths of $50$, $100$, $150$ and $200\,\mathrm{GeV}$. They explicitly omit per-toy background refitting, full detector/theory systematics and spurious-signal studies. The simplified $CL_s$ routine uses nominal counting expectations and flags incomplete signal samples. These limitations must remain visible.
 
-The historical selection and statistical source files are now archived in [code/selection/historical](code/selection/historical/) and [code/statistics/historical](code/statistics/historical/). The numerical outputs and histogram inputs have not yet been recovered into this repository, and the analysis has not been rerun. No quantitative excess or exclusion is asserted at this stage. Part I's narrow mass-window selection must not be carried over unchanged.
+The historical selection and statistical source files are now archived in [code/selection/historical](code/selection/historical/) and [code/statistics/historical](code/statistics/historical/). Ten historical CSV outputs are now archived in [results](results/README.md). Original ROOT inputs, graphical outputs and independent reruns remain outstanding. Historical conditional excess and counting-limit results are documented in the results chapter; no discovery or official exclusion is claimed. Part I's narrow mass-window selection must not be carried over unchanged.
 
 ## Repository organization
 
@@ -46,3 +46,5 @@ See [Part I](../01-Z-Boson-Reconstruction/README.md) for the validated ordinary-
 
 - [Experimental methodology](METHODOLOGY.md)
 - [Statistical methods](STATISTICS.md)
+
+- [Historical numerical results](results/README.md)
