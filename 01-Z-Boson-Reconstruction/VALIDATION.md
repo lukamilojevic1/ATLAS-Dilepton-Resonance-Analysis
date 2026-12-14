@@ -3,7 +3,7 @@
 ## Scope and evidence
 The author ran the five ROOT macros on the recovered input histograms in Ubuntu 26.04 x86_64. The execution logs and supplied ZBoson_Validation.tar.gz were inspected after the run. The archive contains 24 files: 10 PNG images (readability verified), 7 ROOT files (magic headers verified), 5 TXT reports and 2 CSV scans. ROOT object internals were not independently inspected. This is reproduction from archived histograms, not an independent rerun of event selection from original ntuples.
 
-The three template reports are byte-for-byte identical to their historical counterparts in [results](results/README.md), including the 12 stability configurations. The new analytical macros completed with status 0, valid fit flag 1 and covariance status 3 for all six range choices. PNG export initially failed because libjpeg.so.8 and libtiff.so.6 were missing; installing libjpeg-turbo8 and libtiff6 resolved the observed export failure.
+The three template reports (confirmed by matching Git blob IDs) are byte-for-byte identical to their historical counterparts in [results](results/README.md), including the 12 stability configurations. The new analytical macros completed with status 0, valid fit flag 1 and covariance status 3 for all six range choices. PNG export initially failed because libjpeg.so.8 and libtiff.so.6 were missing; installing libjpeg-turbo8 and libtiff6 resolved the observed export failure.
 
 ## Nominal comparison
 
@@ -17,7 +17,7 @@ The three template reports are byte-for-byte identical to their historical count
 | ee fixed background | 91.167783 | 91.167783 | 0.002686 | 325.616401 / 18 |
 | mumu fixed background | 91.178390 | 91.178390 | 0.002120 | 54.722401 / 18 |
 
-The Gaussian mass differs by -2.8714 keV, computed from the unrounded rerun mass minus the archived mass. Its objective and width agree to reported precision. The Voigt mass differs by -433.074 MeV; its historical chi-square was 4526.949/9. Numerical reproduction of the historical Voigt model has not been achieved.
+The Gaussian mass differs by -2.8714 keV, computed from the unrounded rerun mass minus the archived mass. Its objective and width agree to reported precision. The initial additive Voigt v2 mass differed by -433.074 MeV; its historical chi-square was 4526.949/9. The later audit resolved the numerical discrepancy (see below).
 
 ## Sensitivity to fit range
 
@@ -40,3 +40,7 @@ See [template macros](code/fitting/README.md) and [analytical v2](code/fitting/A
 
 ## Voigt diagnostic follow-up
 The archived Voigt report records a slope and background amplitude but not their mathematical placement. A new [diagnostic macro](code/fitting/fit_Z_voigt_audit.C) compares additive exponential background, exponentially tilted signal with constant background, and linear background, with bin-centre and bin-averaged predictions and three starting slopes. All use the same nominal 80–102 GeV range and fixed natural width. These are hypotheses, not recovered historical definitions. The author executed all 18 fits successfully after installing GSL 2.8. Results are summarized in [VOIGT_AUDIT.md](VOIGT_AUDIT.md). The tilted-signal model with bin averaging reproduces the historical mass, sigma, slope, background and chi-square to numerical or reported precision, although the original exact formula and normalization convention are not established. The additive model v2 is preserved as a documented intermediate result.
+
+## Final standalone Voigt reconstruction
+
+The author executed the standalone macro and all four output files are now archived in [reproduced/voigt-reconstructed](reproduced/voigt-reconstructed/). The [report](reproduced/voigt-reconstructed/fit_Z_voigt_reconstructed.txt) confirms mass 91.0079391261 GeV, fit error 0.00358588762294 GeV, chi-square 4526.94866741, NDF 9, status 0 and covariance status 3. The difference from the historical mass is -0.8739 keV. Reduced chi-square remains about 503. The original source and full uncertainty treatment are not established.
