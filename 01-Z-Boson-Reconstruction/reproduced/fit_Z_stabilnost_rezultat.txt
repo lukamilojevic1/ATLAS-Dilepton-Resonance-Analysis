@@ -1,0 +1,30 @@
+CUSTOM EDUCATIONAL STABILITY STUDY - not an official ATLAS measurement
+Official ATLAS Open Data histograms and MC normalisation are used.
+Background is fixed to its scaled MC prediction in the nominal fit.
+The +/-30% background variations are illustrative, not official ATLAS uncertainties.
+The stability envelope is not a complete systematic uncertainty.
+
+===== ee =====
+Nominal: 75-107, BG x1.0 | status=0 | mZ=91.167783 +/- 0.002686 GeV (stat.) | signal_norm=0.949858 +/- 0.000679 | chi2/ndf=325.616401/18=18.089800
+Range: 80-102 GeV | status=0 | mZ=91.170453 +/- 0.002722 GeV (stat.) | signal_norm=0.948746 +/- 0.000691 | chi2/ndf=239.017072/12=19.918089
+Range: 82-100 GeV | status=0 | mZ=91.173413 +/- 0.002764 GeV (stat.) | signal_norm=0.948020 +/- 0.000699 | chi2/ndf=185.996239/10=18.599624
+Background x0.7 | status=0 | mZ=91.167644 +/- 0.002686 GeV (stat.) | signal_norm=0.950097 +/- 0.000679 | chi2/ndf=332.828539/18=18.490474
+Background x1.3 | status=0 | mZ=91.167923 +/- 0.002687 GeV (stat.) | signal_norm=0.949618 +/- 0.000679 | chi2/ndf=318.675435/18=17.704191
+Rebin x2 | status=0 | mZ=91.163246 +/- 0.002780 GeV (stat.) | signal_norm=0.950137 +/- 0.000676 | chi2/ndf=275.601364/9=30.622374
+Nominal mZ = 91.167783 +/- 0.002686 GeV (stat.)
+Stability envelope = +/- 0.005630 GeV (not a complete systematic uncertainty)
+
+===== mumu =====
+Nominal: 75-107, BG x1.0 | status=0 | mZ=91.178390 +/- 0.002120 GeV (stat.) | signal_norm=0.998284 +/- 0.000630 | chi2/ndf=54.722401/18=3.040133
+Range: 80-102 GeV | status=0 | mZ=91.178034 +/- 0.002132 GeV (stat.) | signal_norm=0.998049 +/- 0.000642 | chi2/ndf=31.891914/12=2.657660
+Range: 82-100 GeV | status=0 | mZ=91.177718 +/- 0.002145 GeV (stat.) | signal_norm=0.998005 +/- 0.000649 | chi2/ndf=28.526565/10=2.852657
+Background x0.7 | status=0 | mZ=91.178252 +/- 0.002120 GeV (stat.) | signal_norm=0.998506 +/- 0.000630 | chi2/ndf=57.018263/18=3.167681
+Background x1.3 | status=0 | mZ=91.178528 +/- 0.002120 GeV (stat.) | signal_norm=0.998062 +/- 0.000630 | chi2/ndf=52.779355/18=2.932186
+Rebin x2 | status=0 | mZ=91.177860 +/- 0.002198 GeV (stat.) | signal_norm=0.998372 +/- 0.000628 | chi2/ndf=28.975300/9=3.219478
+Nominal mZ = 91.178390 +/- 0.002120 GeV (stat.)
+Stability envelope = +/- 0.000672 GeV (not a complete systematic uncertainty)
+
+===== NOMINAL CHANNEL DIFFERENCE =====
+mZ(ee)-mZ(mumu) = -0.010607 +/- 0.003422 GeV (stat.)
+Difference stability envelope = +/- 0.006302 GeV (not a complete systematic uncertainty)
+Reference mZ = 91.187600 GeV

@@ -1,0 +1,20 @@
+CUSTOM EDUCATIONAL ANALYSIS - not an official ATLAS measurement
+Official ATLAS Open Data histograms and MC normalisation are used.
+All quoted fit uncertainties are statistical only.
+
+EE FIT_STATUS = 0
+EE Delta_m = -0.017952 +/- 0.002695 GeV
+EE TEMPLATE mZ = 91.169648 +/- 0.002695 GeV
+EE Signal_norm = 0.946663 +/- 0.000679
+EE Background_norm = 5.000000 +/- 0.086177
+EE chi2/ndf = 255.366560/17 = 15.021562
+
+MUMU FIT_STATUS = 0
+MUMU Delta_m = -0.008379 +/- 0.002148 GeV
+MUMU TEMPLATE mZ = 91.179221 +/- 0.002148 GeV
+MUMU Signal_norm = 0.996952 +/- 0.000822
+MUMU Background_norm = 2.801718 +/- 0.704419
+MUMU chi2/ndf = 48.356340/17 = 2.844491
+
+mZ(ee) - mZ(mumu) = -0.009573 +/- 0.003447 GeV (statistical only)
+Reference mZ used by the template method = 91.187600 GeV

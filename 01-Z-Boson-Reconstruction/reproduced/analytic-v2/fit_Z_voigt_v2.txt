@@ -1,0 +1,27 @@
+Reconstructed v2; statistical fit errors only
+Input: data.root
+Histogram: hist_mLL
+Objective: chi-square using stored bin errors, bin-centre model
+Fixed GammaZ (GeV): 2.4952 (0 denotes not applicable)
+Range (GeV): 80 102
+Status: 0
+Valid: 1
+Covariance status: 3
+Near parameter boundary: 0
+Chi2: 9304.05675715
+NDF: 9
+P-value: 0
+Norm = 6759580.94886 +/- 4703.7556719
+mZ = 90.5748657412 +/- 0.00176411904437
+Sigma = 2.03701139159 +/- 0.00230637641789
+BackgroundAtPivot = 13525.6375557 +/- 166.090374021
+Slope = -0.0996540471822 +/- 0.00114507963674
+Historical mass (GeV): 91.00794
+Difference v2 minus historical (GeV): -0.4330742588
+Covariance matrix (parameter order above):
+22125317.799 -0.48053156408 4.39736726958 -526311.975333 -2.90923339299 
+-0.48053156408 3.11211636876e-06 -6.20573813638e-07 0.0011224198951 -2.91372134114e-07 
+4.39736726958 -6.20573813638e-07 5.31937299759e-06 -0.201174862571 -1.01355391688e-06 
+-526311.975333 0.0011224198951 -0.201174862571 27586.0231055 0.167656245963 
+-2.90923339299 -2.91372134114e-07 -1.01355391688e-06 0.167656245963 1.31120976167e-06 
+WARNING: Model goodness of fit is poor or undefined.

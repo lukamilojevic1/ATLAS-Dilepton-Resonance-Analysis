@@ -1,0 +1,6 @@
+FIT_STATUS = 0
+Delta_m = -0.005341 +/- 0.001684 GeV
+TEMPLATE mZ = 91.182259 +/- 0.001684 GeV (statistical fit error only)
+Signal_norm = 0.976166 +/- 0.000462
+Background_norm = 1.500000 +/- 0.065972
+chi2/ndf = 156.283212/17 = 9.193130
