@@ -1,0 +1,3 @@
+# Recovered ordinary Z selection
+
+Recovered from the supplied ZBosonAnalysisHistograms.zip backup. Original ATLAS attribution retained; upstream reference and license are in ../upstream-reference/. The only change made for this archive is replacing the machine-specific input path in main_ZBosonAnalysis.C with ./2lep/. Original PROOF-disabled compatibility changes remain. The original run.sh still asks about PROOF; choose 0. This code has not been compiled or validated here. A possible out-of-bounds write in the two-element lepton index array is retained for historical provenance; do not run the selector on new events until corrected and tested. The existing histogram inputs can be used without executing this selector.
