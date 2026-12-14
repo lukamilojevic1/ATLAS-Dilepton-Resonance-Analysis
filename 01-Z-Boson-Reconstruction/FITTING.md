@@ -2,7 +2,7 @@
 
 ## 1. Objective and provenance
 
-The objective is to investigate how different descriptions of the reconstructed dilepton mass spectrum affect the fitted Z mass parameter. The figures and numerical outputs are from the supplied educational analysis of ATLAS Open Data at 13 TeV. This chapter documents those outputs, not a new fit performed during documentation. The original fit macros and input ROOT histograms must still be recovered and independently executed.
+The objective is to investigate how different descriptions of the reconstructed dilepton mass spectrum affect the fitted Z mass parameter. The figures and numerical outputs are from the supplied educational analysis of ATLAS Open Data at 13 TeV. This chapter documents those outputs, not a new fit performed during documentation. Three original template fit macros and their input histogram backup have now been recovered. See [execution instructions](code/fitting/README.md); independent execution remains outstanding. Gaussian and Voigt original commands remain missing.
 
 All quoted parameter uncertainties below are statistical fit errors only. The historical reference mass used in the supplied template analysis is 91.1876 GeV.
 
@@ -67,11 +67,11 @@ $$
 m_Z^{\mathrm{template}}=m_Z^{\mathrm{ref}}+\delta m.
 $$
 
-The exact interpolation, bin integration, objective function and parameter constraints need to be verified in the original macro. In particular, the reference mass is an input to this method rather than an independently determined quantity.
+The recovered macros evaluate TH1F::Interpolate at shifted bin centres and call ROOT histogram Fit with RS0 (RQS0 for stability). No bin integration option is specified. See the recovered code for parameter constraints. In particular, the reference mass is an input to this method rather than an independently determined quantity.
 
 ![Combined Monte Carlo template fit](figures/fit_Z_template.png)
 
-The supplied output reports a shift of −0.005341 ± 0.001684 GeV. Adding it to 91.187600 GeV gives 91.182259 GeV. The fitted signal and background normalization factors are 0.976166 and 1.500000, respectively. The reported chi-square per degree of freedom is 156.283212/17 = 9.193130. The background factor should be checked for saturation of a fit bound; the numeric output alone does not establish the bounds.
+The supplied output reports a shift of −0.005341 ± 0.001684 GeV. Adding it to 91.187600 GeV gives 91.182259 GeV. The fitted signal and background normalization factors are 0.976166 and 1.500000, respectively. The reported chi-square per degree of freedom is 156.283212/17 = 9.193130. The recovered [combined macro](code/fitting/fit_Z_template.C) sets the background scale bounds to 0.5–1.5, so the reported value reaches the upper bound. The electron-channel fit likewise reaches its upper bound of 5.0.
 
 ## 5. Electron and muon channels
 
@@ -158,7 +158,7 @@ The reported muon template fit has the smallest reduced chi-square of these exam
 
 ## 9. Next validation steps
 
-- Recover the exact fit macros and input histograms.
+- Archive recovered inputs and recover or reconstruct the missing Gaussian and Voigt commands.
 - Verify the model definitions, normalization, fit constraints and statistical objective.
 - Archive the numerical fit logs, covariance information and ROOT outputs.
 - Check the detector calibration, radiative effects and Monte Carlo statistical uncertainty.
