@@ -29,4 +29,4 @@ The routines create ../reproduced/analytic-v2 and write separate TXT reports, CS
 
 Sources: [Gaussian log](../../results/fit_Z_preliminarni_rezultat.txt), [Voigt log](../../results/fit_Z_voigt_rezultat.txt). Both historical fits have poor goodness of fit. The v2 reports calculate the mass difference against these archived values; agreement is not required or guaranteed. Do not substitute new results for old ones.
 
-**Validation status:** source written and statically reviewed; compilation, execution, and numerical comparison have not yet been performed. No new numerical results are asserted.
+**Validation status:** both v2 macros were executed; see [validation](../../VALIDATION.md). The additive Voigt v2 remains an archived intermediate model. The later [Voigt audit](../../VOIGT_AUDIT.md) and standalone reconstruction establish close historical numerical agreement.
