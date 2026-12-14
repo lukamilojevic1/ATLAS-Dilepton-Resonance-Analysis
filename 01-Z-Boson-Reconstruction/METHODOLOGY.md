@@ -2,7 +2,7 @@
 
 ## 1. Dataset and scope
 
-The supplied ATLAS Open Data plots are labelled with a proton–proton centre-of-mass energy of 13 TeV and an integrated luminosity of approximately 10 inverse femtobarns. The supplied plotting script specifies 10064 inverse picobarns (10.064 inverse femtobarns). Whether that exact script generated every archived figure must still be confirmed.
+The supplied ATLAS Open Data plots are labelled with a proton–proton centre-of-mass energy of $\sqrt{s}=13\,\mathrm{TeV}$ and an integrated luminosity of approximately $10\,\mathrm{fb}^{-1}$. The supplied plotting script specifies $\mathcal L=10064\,\mathrm{pb}^{-1}=10.064\,\mathrm{fb}^{-1}$. Whether that exact script generated every archived figure must still be confirmed.
 
 The educational analysis uses reconstructed objects rather than raw detector electronic signals. The objective is to reconstruct the Z resonance in electron and muon pairs and compare observed distributions with simulated predictions.
 
