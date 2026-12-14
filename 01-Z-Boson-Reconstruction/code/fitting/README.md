@@ -18,8 +18,12 @@ Run separately. The macros read the sample ROOT files from the working directory
 
 The template macros evaluate interpolated bin contents at bin centres, using ROOT histogram Fit with RS0 or RQS0. Combined signal includes Zee, Zmumu and Ztautau; individual channels use only the matching direct decay as signal. Luminosity is 10064 pb^-1. The combined background scale reached its upper bound of 1.5; the electron-channel background scale reached its upper bound of 5. These constraints and the poor goodness of fit limit interpretation. The displayed prediction errors are not a full uncertainty model for the fit. Numerical convergence alone is insufficient. The original Gaussian and Voigt commands are still missing.
 
-Not executed here; compare new output against [archived results](../../results/README.md) before claiming reproduction.
+Executed by the author; the three text reports match the archived originals byte-for-byte. See [validation](../../VALIDATION.md).
 
 ## Reconstructed analytical fits (v2)
 
 See [Gaussian and Voigt methodological revision](ANALYTIC_V2.md) for the new implementations, execution instructions and limitations.
+
+## Voigt test cases and final reconstruction
+
+See [voigt-models](voigt-models/README.md). From input-histograms, run `root -l -b -q '../code/fitting/fit_Z_voigt_reconstructed.C'` to reproduce the final bin-averaged model. The standalone output is archived in [reproduced](../../reproduced/voigt-reconstructed/).
