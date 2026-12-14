@@ -75,7 +75,9 @@ The supplied output reports a shift of $\delta m=(-0.005341\pm0.001684)\,\mathrm
 
 $$
 m_Z^{\mathrm{template}}=91.187600-0.005341=91.182259\,\mathrm{GeV}.
-$ The fitted signal and background normalization factors are 0.976166 and 1.500000, respectively. The reported chi-square per degree of freedom is 156.283212/17 = 9.193130. The recovered [combined macro](code/fitting/fit_Z_template.C) sets the background scale bounds to 0.5–1.5, so the reported value reaches the upper bound. The electron-channel fit likewise reaches its upper bound of 5.0.
+$$
+
+The fitted signal and background normalization factors are 0.976166 and 1.500000, respectively. The reported chi-square per degree of freedom is 156.283212/17 = 9.193130. The recovered [combined macro](code/fitting/fit_Z_template.C) sets the background scale bounds to 0.5–1.5, so the reported value reaches the upper bound. The electron-channel fit likewise reaches its upper bound of 5.0.
 
 ## 5. Electron and muon channels
 
