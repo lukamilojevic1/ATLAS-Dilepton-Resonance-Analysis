@@ -1,0 +1,2 @@
+total_scenarios,valid_fits,baseline_observed,baseline_background,baseline_local_p,baseline_local_Z,min_background,max_background,min_local_p,max_local_p,min_local_Z,max_local_Z
+72,72,2,0.0218166087998,0.00023454905368,3.49780834233,0.0152076055068,0.0857212911678,0.000114469930675,0.00347070369602,2.69964224976,3.68473594588
