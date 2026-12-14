@@ -48,7 +48,9 @@ q\bar q\to \gamma^*/Z\to\ell^+\ell^-,
 \qquad \ell=e,\mu.
 $$
 
-![Neutral-current Drell–Yan schematic](figures/feynman/drell_yan.svg)
+![Neutral-current Drell–Yan production at leading order](https://media.springernature.com/lw685/springer-static/image/art%3A10.1140%2Fepjc%2Fs10052-022-11133-y/MediaObjects/10052_2022_11133_Fig1_HTML.png)
+
+*Figure reproduced without modification from Ball, R. D., Candido, A., Forte, S. et al., “Parton distributions and new physics searches: the Drell–Yan forward–backward asymmetry as a case study,” Eur. Phys. J. C 82, 1160 (2022), Fig. 1. [DOI: 10.1140/epjc/s10052-022-11133-y](https://doi.org/10.1140/epjc/s10052-022-11133-y). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). External published illustration, not an original figure of this project.*
 
 Leading-order parton-level topology; not a detector event display. Fermion arrows indicate fermion-number flow.
 
