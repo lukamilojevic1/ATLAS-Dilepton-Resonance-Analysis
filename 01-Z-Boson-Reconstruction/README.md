@@ -14,8 +14,9 @@ Reconstruct the Standard Model Z resonance in electron and muon pairs using ATLA
 
 ## Repository contents
 
+- [Theoretical foundations](THEORY.md): electroweak physics, Drell–Yan production, relativistic kinematics and resonance line shapes.
 - [Code](code/): analysis implementation (to be added).
-- [Figures](figures/): invariant-mass and kinematic distributions (to be added).
+- [Figures](figures/): inclusive, electron and muon invariant-mass distributions; additional kinematic plots are planned.
 
 ## Status and limitations
 
