@@ -100,7 +100,7 @@ m_{\ell\ell}^2 &\simeq 2p_{T1}p_{T2}
 \end{aligned}
 $$
 
-For example, two massless leptons with $p_T=45$ GeV each, equal pseudorapidities and opposite azimuths give $m_{\ell\ell}=\sqrt{2(45)^2(1+1)}=90$ GeV. This is an illustrative calculation, not an observed event.
+For example, two massless leptons with $p_T=45\,\mathrm{GeV}$ each, equal pseudorapidities and opposite azimuths give $m_{\ell\ell}=\sqrt{2(45)^2(1+1)}\,\mathrm{GeV}=90\,\mathrm{GeV}$. This is an illustrative calculation, not an observed event.
 
 ## 6. Resonance line shape and lifetime
 
@@ -116,9 +116,13 @@ $$
 \frac{1}{(\hat s-M_Z^2)^2+M_Z^2\Gamma_Z^2}.
 $$
 
-Close to the resonance, $\hat s-M_Z^2=(m-M_Z)(m+M_Z)\simeq 2M_Z(m-M_Z)$, yielding the familiar approximate Lorentzian in mass. The natural width and mean lifetime obey $\tau=\hbar/\Gamma_Z$. Using the historical width input 2.4952 GeV and $\hbar\simeq6.5821\times10^{-25}$ GeV s gives $\tau\simeq2.64\times10^{-25}$ s.
+Close to the resonance, $\hat s-M_Z^2=(m-M_Z)(m+M_Z)\simeq 2M_Z(m-M_Z)$, yielding the familiar approximate Lorentzian in mass. The natural width and mean lifetime obey $\tau=\hbar/\Gamma_Z$. Using the historical width input $\Gamma_Z=2.4952\,\mathrm{GeV}$ and $\hbar\simeq6.5821\times10^{-25}\,\mathrm{GeV\,s}$ gives
 
-The mass parameter depends on the line-shape convention. The historical LEP reference used by this project is 91.1876 GeV [1,2]; it must not be equated automatically with the maximum of a reconstructed histogram or with a fixed-width pole mass.
+$
+\tau\simeq2.64\times10^{-25}\,\mathrm{s}.
+$
+
+The mass parameter depends on the line-shape convention. The historical LEP reference used by this project is $91.1876\,\mathrm{GeV}$ [1,2]; it must not be equated automatically with the maximum of a reconstructed histogram or with a fixed-width pole mass.
 
 ## 7. Detector response and fit models
 
@@ -148,7 +152,7 @@ where $S_i$ is a shifted signal prediction, $B_i$ is the background prediction a
 
 ## 8. From theory to the observed distributions
 
-The supplied educational plots are labelled 13 TeV and approximately 10 inverse femtobarns. Black points show data; coloured histograms show simulated contributions. The lower panels display data/prediction ratios.
+The supplied educational plots are labelled $13\,\mathrm{TeV}$ and approximately $10\,\mathrm{fb}^{-1}$. Black points show data; coloured histograms show simulated contributions. The lower panels display data/prediction ratios.
 
 ### Inclusive dilepton spectrum
 
