@@ -4,9 +4,32 @@ The exploratory Gaussian and Voigt analyses produced archived figures and numeri
 
 ## Models and assumptions
 
-Both routines read hist_mLL from recovered data.root (30 uniform bins, 68–114 GeV) and fit counts at bin centres using the stored data errors and ROOT chi-square minimization (RSQN0). Bins with zero error are excluded. No MC subtraction is performed. The Gaussian is a signal-only local approximation, N times the normalized Gaussian density; sigma is an effective width. The Voigt is N times TMath::Voigt(m-mZ,sigma,GammaZ), plus B exp[k(m-91.1876 GeV)], where B is the background count at the pivot and k has units GeV^-1. The fixed Lorentzian full width GammaZ=2.4952 GeV is taken from the archived Voigt log. Sigma is an effective Gaussian smearing parameter, not an independently calibrated detector resolution. N has units counts times GeV in this bin-centre convention; it is not the integrated event yield without division by bin width. The historical background functional form is not established.
+Both routines read `hist_mLL` from the recovered `data.root` (30 uniform bins spanning $68$–$114\,\mathrm{GeV}$). They minimize $\chi^2$ using the stored data errors and evaluate the model at bin centres (ROOT option `RSQN0`). Bins with zero error are excluded. No Monte Carlo (MC) subtraction is performed.
 
-The nominal fit windows (Gaussian 85–97 GeV, Voigt 80–102 GeV) and two alternative windows for each are new choices, motivated by a local peak approximation versus a broader line-shape study. They are not inferred exact historical windows. See ZAnalyticFitV2.h for initial parameters, parameter bounds, and all intervals. Changing ranges and model assumptions can change the fitted mass.
+The Gaussian is a signal-only local approximation:
+
+$
+f_G(m)=N\,G(m-m_Z;\sigma).
+$
+
+Here $G$ is the normalized Gaussian density and $\sigma$ is its effective width.
+
+The additive Voigt v2 model is
+
+$
+f_V(m)=N\,V(m-m_Z;\sigma,\Gamma_Z)+B\exp\left[k(m-m_0)\right],
+$
+
+$
+m_0=91.1876\,\mathrm{GeV},\qquad
+\Gamma_Z=2.4952\,\mathrm{GeV}.
+$
+
+Here $V$ denotes `TMath::Voigt`, $B$ is the background count at the pivot $m_0$, and $k$ has units $\mathrm{GeV}^{-1}$. The fixed Lorentzian full width $\Gamma_Z$ is taken from the archived Voigt log. The effective Gaussian smearing parameter $\sigma$ is not an independently calibrated detector resolution. The normalization $N$ has units of counts times $\mathrm{GeV}$; dividing by the bin width $\Delta m$ gives the corresponding integrated signal yield in this bin-centre convention.
+
+The original historical formula is not known exactly. The additive v2 model above is distinct from the later [bin-averaged tilted-signal reconstruction](../../VOIGT_AUDIT.md).
+
+The nominal fit windows (Gaussian $85$–$97\,\mathrm{GeV}$, Voigt $80$–$102\,\mathrm{GeV}$) and two alternative windows for each are new choices, motivated by a local peak approximation versus a broader line-shape study. They are not inferred exact historical windows. See `ZAnalyticFitV2.h` for initial parameters, parameter bounds, and all intervals. Changing ranges and model assumptions can change the fitted mass.
 
 ## Execution
 
