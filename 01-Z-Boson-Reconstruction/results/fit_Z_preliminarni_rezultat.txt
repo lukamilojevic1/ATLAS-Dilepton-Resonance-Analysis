@@ -1,0 +1,4 @@
+FIT_STATUS = 0
+PRELIMINARNI mZ = 90.564356 +/- 0.001656 GeV
+Efektivna sigma = 2.896371 +/- 0.001645 GeV
+chi2/ndf = 17732.859/5 = 3546.572

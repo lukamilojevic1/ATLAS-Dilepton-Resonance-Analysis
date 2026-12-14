@@ -1,0 +1,17 @@
+****************************************
+Minimizer is Minuit2 / Migrad
+Chi2                      =      4526.95
+NDf                       =            9
+Edm                       =  2.09151e-06
+NCalls                    =          175
+Norm                      =  6.65549e+06   +/-   4517.75      	 (limited)
+mZ                        =      91.0079   +/-   0.00358541   	 (limited)
+sigma_det                 =      1.96966   +/-   0.00232081   	 (limited)
+slope                     =   -0.0571147   +/-   0.000351376  	 (limited)
+background                =      16146.7   +/-   121.929      	 (limited)
+FIT_STATUS = 0
+VOIGT mZ = 91.007940 +/- 0.003585 GeV
+Detektorska sigma = 1.969658 +/- 0.002321 GeV
+Prirodna sirina GammaZ = 2.495200 GeV (fiksirana)
+slope = -0.057115 +/- 0.000351
+chi2/ndf = 4526.949/9 = 502.994
