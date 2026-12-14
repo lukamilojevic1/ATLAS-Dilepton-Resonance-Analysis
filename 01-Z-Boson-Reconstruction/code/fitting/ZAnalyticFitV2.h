@@ -13,6 +13,9 @@
 #include <TLegend.h>
 #include <TSystem.h>
 #include <TStyle.h>
+#include <TAxis.h>
+#include <TMatrixDSym.h>
+#include <utility>
 #include <algorithm>
 #include <cmath>
 #include <fstream>
@@ -77,7 +80,7 @@ inline void run(bool useVoigt, const char *input, const char *output) {
             if(data->GetBinCenter(i)>=lo && data->GetBinCenter(i)<=hi && data->GetBinError(i)>0) ++used;
         if(used<=np) throw std::runtime_error("Too few nonzero-error bins");
         TF1 model(("model_"+tag+"_"+std::to_string(j)).c_str(),useVoigt?voigt:gaussian,lo,hi,np);
-        model.SetParNames("Norm","mZ","Sigma");
+        model.SetParName(0,"Norm"); model.SetParName(1,"mZ"); model.SetParName(2,"Sigma");
         model.SetParameters(norm,pivot,useVoigt?2.0:3.0);
         if(useVoigt){model.SetParName(3,"BackgroundAtPivot");model.SetParName(4,"Slope");model.SetParameter(3,0.03*peak);model.SetParameter(4,-0.05);}
         for(int k=0;k<np;++k) model.SetParLimits(k,low[k],high[k]);
@@ -127,6 +130,7 @@ inline void run(bool useVoigt, const char *input, const char *output) {
         TGraph curve;curve.SetName("fit_curve");
         for(int i=0;i<=400;++i){double x=lo+(hi-lo)*i/400.;curve.SetPoint(i,x,model.Eval(x));}
         curve.Write();out.Close();
+        data->GetXaxis()->SetRange(0,0);
         std::cout<<tag<<" v2: mZ="<<fit->Parameter(1)<<" +/- "<<fit->ParError(1)
                  <<" GeV, status="<<status<<", chi2/ndf="<<chi<<"/"<<ndf<<"\n";
     }
