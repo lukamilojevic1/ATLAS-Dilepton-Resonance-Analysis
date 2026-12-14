@@ -83,4 +83,4 @@ It bisects to find the observed upper signal strength at $CL_s=0.05$. No nuisanc
 
 ## Validation status
 
-All mathematical definitions above were inspected in the archived C++ source. Actual numerical outputs, fit diagnostics and toy results have not yet been recovered and independently reproduced. No numerical excess or exclusion is asserted here.
+All mathematical definitions above were inspected in the archived C++ source. Six histogram-level procedures have been reproduced, with exact matches for nine CSVs and ten PNGs. See [validation](VALIDATION.md), [historical results](results/README.md) and [discussion](DISCUSSION.md). These conditional diagnostics do not establish a discovery or official exclusion.
