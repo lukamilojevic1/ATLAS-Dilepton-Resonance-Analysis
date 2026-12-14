@@ -66,6 +66,16 @@ This project is not an official ATLAS Collaboration analysis.
 - [CERN ROOT](https://root.cern/)
 - [Original ATLAS C++ analysis framework](https://github.com/atlas-outreach-data-tools/atlas-outreach-cpp-framework-13tev)
 
-## 7. Project Status
+## 7. Research timeline
+
+| Period | Documented milestone |
+|---|---|
+| July 2026 | Early written draft on Z boson reconstruction using ATLAS Open Data. |
+| August 2026 | High-mass dilepton exploration; surviving backup of high-mass histograms and analysis material carries August timestamps. |
+| December 2026 | Consolidation of historical analysis materials, GitHub archival, documentation and histogram-level numerical reproduction of both studies. |
+
+The timeline distinguishes the development of the research from its later archival in this repository. July is supported by a dated manuscript draft; August by earlier analysis records and backup timestamps. The precise dates of individual historical fits and statistical runs are not established by these records. See the timelines in [Part I](01-Z-Boson-Reconstruction/README.md#research-timeline) and [Part II](02-ZPrime-Resonance-Search/README.md#research-timeline).
+
+## 8. Project Status
 
 Part I: histogram-level numerical reproduction completed, including the 18-case Voigt audit and standalone reconstruction. Event-level reproduction and a complete uncertainty budget remain outstanding. Part II: original high-mass histograms, code, figures and numerical outputs archived. Six histogram-level statistical procedures reproduced; all nine CSV and ten PNG pairs match exactly. See [validation](02-ZPrime-Resonance-Search/VALIDATION.md) and [scientific discussion](02-ZPrime-Resonance-Search/DISCUSSION.md). Raw-event reproduction and a complete systematic uncertainty treatment remain outstanding.
