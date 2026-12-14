@@ -8,22 +8,22 @@ Both routines read `hist_mLL` from the recovered `data.root` (30 uniform bins sp
 
 The Gaussian is a signal-only local approximation:
 
-$
+$$
 f_G(m)=N\,G(m-m_Z;\sigma).
-$
+$$
 
 Here $G$ is the normalized Gaussian density and $\sigma$ is its effective width.
 
 The additive Voigt v2 model is
 
-$
+$$
 f_V(m)=N\,V(m-m_Z;\sigma,\Gamma_Z)+B\exp\left[k(m-m_0)\right],
-$
+$$
 
-$
+$$
 m_0=91.1876\,\mathrm{GeV},\qquad
 \Gamma_Z=2.4952\,\mathrm{GeV}.
-$
+$$
 
 Here $V$ denotes `TMath::Voigt`, $B$ is the background count at the pivot $m_0$, and $k$ has units $\mathrm{GeV}^{-1}$. The fixed Lorentzian full width $\Gamma_Z$ is taken from the archived Voigt log. The effective Gaussian smearing parameter $\sigma$ is not an independently calibrated detector resolution. The normalization $N$ has units of counts times $\mathrm{GeV}$; dividing by the bin width $\Delta m$ gives the corresponding integrated signal yield in this bin-centre convention.
 
