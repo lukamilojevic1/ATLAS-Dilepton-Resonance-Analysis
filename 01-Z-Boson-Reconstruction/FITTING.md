@@ -168,7 +168,7 @@ Reconstruction of the known Z resonance is an educational benchmark; it does not
 
 ## Sources
 
-Numerical values transcribed from supplied analysis logs: fit_Z_preliminarni_rezultat.txt, fit_Z_voigt_rezultat.txt, fit_Z_template_rezultat.txt, fit_Z_kanali_rezultat.txt and fit_Z_stabilnost_rezultat.txt. These logs are not yet archived in this repository.
+Numerical values transcribed from supplied analysis logs: fit_Z_preliminarni_rezultat.txt, fit_Z_voigt_rezultat.txt, fit_Z_template_rezultat.txt, fit_Z_kanali_rezultat.txt and fit_Z_stabilnost_rezultat.txt. These logs are archived in [results/](results/README.md).
 
 - [Particle Data Group](https://pdg.lbl.gov/) — particle properties and statistical methods.
 - [ROOT fitting manual](https://root.cern/manual/fitting/) — histogram fitting.
