@@ -36,7 +36,7 @@ The central objective is to investigate dilepton invariant mass distributions, b
 - Histograms and statistical fitting
 - Results and physical interpretation
 
-### Part II — Exploratory Z′ Resonance Search (planned repository section)
+### [Part II — Exploratory Z′ Resonance Search](02-ZPrime-Resonance-Search/README.md)
 
 - Physics beyond the Standard Model
 - High-mass dilepton event selection
@@ -68,4 +68,4 @@ This project is not an official ATLAS Collaboration analysis.
 
 ## 7. Project Status
 
-Currently under development. Analysis code, figures, numerical results and technical documentation will be added progressively.
+Part I: histogram-level numerical reproduction completed, including the 18-case Voigt audit and standalone reconstruction. Event-level reproduction and a complete uncertainty budget remain outstanding. Part II: initial scope and organization established; historical high-mass inputs and results are not yet archived.
