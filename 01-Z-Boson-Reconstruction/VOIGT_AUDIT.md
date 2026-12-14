@@ -17,20 +17,20 @@ Representative rows use starting slope zero, not selection by mass. The linear m
 
 The bin-averaged tilted model is
 
-$
+$$
 f(m)=N\,V(m-m_Z;\sigma,\Gamma_Z)\exp[k(m-m_0)]+B,
-$
+$$
 
-$
+$$
 m_0=91.1876\,\mathrm{GeV},\qquad
 \Gamma_Z=2.4952\,\mathrm{GeV}.
-$
+$$
 
 ROOT option `I` evaluates the bin-average of the function rather than only its centre:
 
-$
+$$
 \mu_i=\frac{1}{\Delta m_i}\int_{m_i^-}^{m_i^+} f(m)\,dm.
-$
+$$
 
 | Parameter | Historical | Bin-averaged tilted model |
 |---|---:|---:|
