@@ -7,21 +7,21 @@ The three template reports (confirmed by matching Git blob IDs) are byte-for-byt
 
 ## Nominal comparison
 
-| Fit | Historical mass (GeV) | Rerun mass (GeV) | Rerun fit error (GeV) | Rerun chi-square / ndf |
+| Fit | Historical mass (GeV) | Rerun mass (GeV) | Rerun fit error (GeV) | Rerun χ² / ndf |
 |---|---:|---:|---:|---:|
 | Gaussian | 90.564356 | 90.564353 | 0.001656 | 17732.859 / 5 |
 | Voigt | 91.007940 | 90.574866 | 0.001764 | 9304.057 / 9 |
 | Combined MC template | 91.182259 | 91.182259 | 0.001684 | 156.283212 / 17 |
-| ee | 91.169648 | 91.169648 | 0.002695 | 255.366560 / 17 |
-| mumu | 91.179221 | 91.179221 | 0.002148 | 48.356340 / 17 |
-| ee fixed background | 91.167783 | 91.167783 | 0.002686 | 325.616401 / 18 |
-| mumu fixed background | 91.178390 | 91.178390 | 0.002120 | 54.722401 / 18 |
+| $e^+e^-$ | 91.169648 | 91.169648 | 0.002695 | 255.366560 / 17 |
+| $\mu^+\mu^-$ | 91.179221 | 91.179221 | 0.002148 | 48.356340 / 17 |
+| $e^+e^-$ fixed background | 91.167783 | 91.167783 | 0.002686 | 325.616401 / 18 |
+| $\mu^+\mu^-$ fixed background | 91.178390 | 91.178390 | 0.002120 | 54.722401 / 18 |
 
-The Gaussian mass differs by -2.8714 keV, computed from the unrounded rerun mass minus the archived mass. Its objective and width agree to reported precision. The initial additive Voigt v2 mass differed by -433.074 MeV; its historical chi-square was 4526.949/9. The later audit resolved the numerical discrepancy (see below).
+The Gaussian mass differs by $-2.8714\,\mathrm{keV}$, computed from the unrounded rerun mass minus the archived mass. Its objective and width agree to reported precision. The initial additive Voigt v2 mass differed by $-433.074\,\mathrm{MeV}$; its historical chi-square was 4526.949/9. The later audit resolved the numerical discrepancy (see below).
 
 ## Sensitivity to fit range
 
-| Model | Window (GeV) | Mass (GeV) | Chi-square / ndf |
+| Model | Window (GeV) | Mass (GeV) | χ² / ndf |
 |---|---|---:|---:|
 | Gaussian | 85–97 | 90.564353 | 17732.859 / 5 |
 | Gaussian | 83–99 | 90.508282 | 53819.418 / 7 |
@@ -43,4 +43,4 @@ The archived Voigt report records a slope and background amplitude but not their
 
 ## Final standalone Voigt reconstruction
 
-The author executed the standalone macro and all four output files are now archived in [reproduced/voigt-reconstructed](reproduced/voigt-reconstructed/). The [report](reproduced/voigt-reconstructed/fit_Z_voigt_reconstructed.txt) confirms mass 91.0079391261 GeV, fit error 0.00358588762294 GeV, chi-square 4526.94866741, NDF 9, status 0 and covariance status 3. The difference from the historical mass is -0.8739 keV. Reduced chi-square remains about 503. The original source and full uncertainty treatment are not established.
+The author executed the standalone macro and all four output files are now archived in [reproduced/voigt-reconstructed](reproduced/voigt-reconstructed/). The [report](reproduced/voigt-reconstructed/fit_Z_voigt_reconstructed.txt) confirms $m_Z=(91.0079391261\pm0.00358588762294)\,\mathrm{GeV}$, $\chi^2=4526.94866741$, $\mathrm{ndf}=9$, status 0 and covariance status 3. The difference from the historical mass is $-0.8739\,\mathrm{keV}$. Reduced chi-square remains about 503. The original source and full uncertainty treatment are not established.
