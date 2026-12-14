@@ -16,10 +16,10 @@ The submitted high-mass selector requires electron or muon trigger, tight identi
 - The two leptons are assigned in input order; verify whether the input is pT ordered before calling them leading and subleading.
 - Submitted compatibility changes disable PROOF and use a machine-specific input directory. Portable run instructions should replace local absolute paths with configurable inputs.
 - Some histogram definitions have no visible entries in the supplied plots. The cause needs to be established from the fill logic and original ROOT outputs.
-- Original Gaussian, Voigt and template fit macros have not been located among the supplied source files.
+- Original Gaussian and Voigt fit commands have not been recovered. The three template macros have now been recovered and archived in [fitting/](fitting/README.md), with portable paths.
 
 ## Reproduction status
 
-The original numerical fit logs and ROOT outputs are available in [results](../results/README.md). Their existence does not replace the missing historical fit macros or the exact ordinary Z analysis snapshot. The current environment has neither ROOT nor uproot available, so no compilation or ROOT object inspection has been performed. Preserve the historical outputs; any reconstructed or corrected code must be separately identified, tested and compared against them.
+The original numerical fit logs and ROOT outputs are available in [results](../results/README.md). The ordinary Z selector and all 30 input ROOT files were recovered in the author's ZIP backup; a prepared upload bundle contains the selector and histogram inputs. They are not yet confirmed present on GitHub. The recovered selector has a Z mass window and zero-jet requirement. Its historical execution has not been independently established. The current environment has neither ROOT nor uproot available, so no compilation or ROOT object inspection has been performed. Preserve the historical outputs; any reconstructed or corrected code must be separately identified, tested and compared against them.
 
 Do not present the upstream snapshot as the author's own code or as a verified reproduction of the results.
