@@ -1,0 +1,2 @@
+fit_status,search_low_GeV,search_high_GeV,total_windows,best_width_GeV,best_low_GeV,best_high_GeV,best_data,best_background,minimum_local_p,toys,seed,exceedances,multiscale_global_p_ee,global_p_ee_CI95_low,global_p_ee_CI95_high,approx_two_channel_p
+0,500,3000,194,50,2350,2400,2,0.0218166087998,0.00023454905368,500000,526448,5873,0.011746,0.0114510926254,0.0120484097475,0.023354031484
