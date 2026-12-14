@@ -12,6 +12,15 @@ Reconstruct the Standard Model Z resonance in electron and muon pairs using ATLA
 - Gaussian, Voigt and Monte Carlo template fits.
 - Electron–muon channel comparison and fit stability tests.
 
+## Research timeline
+
+| Period | Documented milestone |
+|---|---|
+| July 2026 | An early manuscript draft on Z boson reconstruction using ATLAS Open Data was prepared. This establishes early work on the subject, not the completion date of the fits. |
+| December 2026 | Historical ROOT histograms, C++ macros, plots and fit results were consolidated and archived on GitHub. Histogram-level fit reproduction, channel stability checks and the Voigt-model audit were documented. |
+
+The historical outputs predate their GitHub archival; individual original fit dates are not assigned where supporting records are unavailable. The December commits record the portfolio preparation and numerical validation.
+
 ## Repository contents
 
 - [Theoretical foundations](THEORY.md): electroweak physics, Drell–Yan production, relativistic kinematics and resonance line shapes.
