@@ -23,7 +23,7 @@ Reconstruct the Standard Model Z resonance in electron and muon pairs using ATLA
 
 - [Numerical validation](VALIDATION.md): historical versus rerun results.
 - [Scientific discussion](DISCUSSION.md): interpretation and limitations.
-- [Reproduced outputs](reproduced/): 24 files from the executed histogram fits.
+- [Reproduced outputs](reproduced/): 29 fit artifacts: 24 initial rerun outputs, one Voigt audit CSV and four standalone reconstruction outputs.
 
 - [Voigt model comparison](VOIGT_AUDIT.md): completed 18-case diagnostic study.
 - [Voigt test cases](code/fitting/voigt-models/): mathematical definitions and test instructions.
