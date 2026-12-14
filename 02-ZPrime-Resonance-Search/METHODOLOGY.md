@@ -41,4 +41,4 @@ This describes the implemented formula, not independent validation of the cross 
 5. Test robustness to sideband model and range choices.
 6. Calculate simplified combined counting CLs where both signal yields exist.
 
-See [statistical methods](STATISTICS.md). These procedures are documented from archived code, not independently reproduced results. Histogram inputs and historical outputs are still required.
+See [statistical methods](STATISTICS.md). Six histogram-level procedures were reproduced from the archived inputs. See [validation](VALIDATION.md). Raw-event selection and event-level candidate inspection remain outstanding, as does a complete normalization audit.
