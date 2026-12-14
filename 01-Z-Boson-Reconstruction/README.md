@@ -27,7 +27,7 @@ Reconstruct the Standard Model Z resonance in electron and muon pairs using ATLA
 
 - [Voigt model comparison](VOIGT_AUDIT.md): completed 18-case diagnostic study.
 - [Voigt test cases](code/fitting/voigt-models/): mathematical definitions and test instructions.
-- [Feynman diagram](figures/feynman/drell_yan.svg): leading-order neutral-current production.
+- [Published Feynman diagram](THEORY.md#3-drellyan-production): leading-order neutral-current production, reproduced from Ball et al. (2022), CC BY 4.0.
 
 ## Status and limitations
 
