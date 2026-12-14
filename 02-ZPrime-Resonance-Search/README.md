@@ -14,15 +14,6 @@ $$
 
 [Read the theoretical foundations](THEORY.md): gauge extensions, fermion couplings, production, line shape, invariant mass and background.
 
-## Research timeline
-
-| Period | Documented milestone |
-|---|---|
-| August 2026 | Earlier exploratory high-mass dilepton analysis was underway. The recovered backup of the high-mass histogram files and associated analysis material carries August 2026 timestamps. |
-| December 2026 | Historical C++ macros, ROOT histograms, statistical CSV results and original plots were collected and archived on GitHub. Six statistical procedures were rerun, including the fixed-width and multiscale searches, sideband fits, robustness tests, window statistics and simplified counting limits. |
-
-The August records document earlier research activity and the surviving backup, not a verified execution date for every historical statistical result. December records the repository preparation and confirmed numerical reproduction, with nine identical CSV and ten identical PNG output pairs. See [validation](VALIDATION.md).
-
 ## Analysis workflow
 
 1. Audit the high-mass event selection and sample normalization separately from Part I.
