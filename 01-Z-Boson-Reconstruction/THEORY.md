@@ -72,7 +72,7 @@ The transverse momentum, azimuthal angle and pseudorapidity are defined by
 
 $$
 p_T=\sqrt{p_x^2+p_y^2},\quad
-\phi=\operatorname{atan2}(p_y,p_x),\quad
+\phi=\mathrm{atan2}(p_y,p_x),\quad
 \eta=-\ln\tan(\theta/2).
 $$
 
