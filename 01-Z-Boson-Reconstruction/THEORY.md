@@ -48,13 +48,9 @@ q\bar q\to \gamma^*/Z\to\ell^+\ell^-,
 \qquad \ell=e,\mu.
 $$
 
-A schematic leading-order Feynman topology (not a detector event display):
+![Neutral-current Drell–Yan schematic](figures/feynman/drell_yan.svg)
 
-~~~text
-q      \                 / l-
-        >--- gamma*/Z ---<
-qbar   /                 \ l+
-~~~
+Leading-order parton-level topology; not a detector event display. Fermion arrows indicate fermion-number flow.
 
 The neutral-current amplitude is a coherent sum, $\mathcal M=\mathcal M_\gamma+\mathcal M_Z$, so the cross section contains interference. Near the Z resonance the Z contribution is enhanced.
 
@@ -178,7 +174,7 @@ $$
 
 For independent bins and an appropriate model with $k$ freely fitted parameters, the nominal degrees of freedom are $N_{\rm bins}-k$. Correlations or non-Gaussian counting statistics can require different treatments. Small statistical parameter errors do not establish accuracy when model agreement is poor.
 
-The Gaussian, Voigt and template fits will be compared in the results chapter. Stability under changes to fit range, background scaling and binning is useful, but is not a complete systematic uncertainty budget. Reconstruction of the Z peak does not by itself validate a high-mass Z-prime search.
+The Gaussian, Voigt and template fits are compared in [FITTING.md](FITTING.md). Stability under changes to fit range, background scaling and binning is useful, but is not a complete systematic uncertainty budget. Reconstruction of the Z peak does not by itself validate a high-mass Z-prime search.
 
 ## References
 
@@ -190,8 +186,3 @@ The Gaussian, Voigt and template fits will be compared in the results chapter. S
 
 Independent educational project; not an official ATLAS measurement.
 
-## Leading-order Feynman diagram
-
-![Neutral-current Drell–Yan schematic](figures/feynman/drell_yan.svg)
-
-The diagram represents the parton-level process q qbar → Z/γ* → lepton pair. The photon and Z contributions are coherent amplitudes; the diagram is a schematic, not a collision event display. Fermion arrows indicate fermion-number flow.
