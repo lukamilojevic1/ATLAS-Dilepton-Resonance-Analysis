@@ -1,10 +1,6 @@
 #include "ZAnalyticFitV2.h"
 // Diagnostic hypotheses, not recovered historical code.
-namespace voigt_audit {
-double additive(double*x,double*p){return p[0]*TMath::Voigt(x[0]-p[1],p[2],2.4952)+p[3]*std::exp(p[4]*(x[0]-91.1876));}
-double tilted(double*x,double*p){return p[0]*TMath::Voigt(x[0]-p[1],p[2],2.4952)*std::exp(p[4]*(x[0]-91.1876))+p[3];}
-double linear(double*x,double*p){return p[0]*TMath::Voigt(x[0]-p[1],p[2],2.4952)+p[3]*(1+p[4]*(x[0]-91.1876));}
-}
+#include "voigt-models/Models.h"
 void fit_Z_voigt_audit(){
  TFile f("data.root","READ"); auto *h=dynamic_cast<TH1*>(f.Get("hist_mLL"));
  if(f.IsZombie()||!h||h->GetNbinsX()!=30||std::abs(h->GetXaxis()->GetXmin()-68)>1e-6||std::abs(h->GetXaxis()->GetXmax()-114)>1e-6) throw std::runtime_error("Unexpected input");
