@@ -18,4 +18,4 @@ This directory preserves the original numerical and ROOT outputs of the educatio
 - [fit_Z_ee_fixedBG.root](fit_Z_ee_fixedBG.root)
 - [fit_Z_mumu_fixedBG.root](fit_Z_mumu_fixedBG.root)
 
-Preserve original filenames and contents. All ten files were retrieved through GitHub; numerical logs were readable and binary ROOT headers were checked. ROOT object contents and numerical reproducibility must be independently checked. Quoted fit uncertainties are statistical only. This is an educational analysis, not an official ATLAS measurement.
+Preserve original filenames and contents. All ten files were retrieved through GitHub; numerical logs were readable and binary ROOT headers were checked. The three template text reports match their rerun counterparts by Git blob ID; ROOT object contents remain independently unchecked. See [validation](../VALIDATION.md). Quoted fit uncertainties are statistical only. This is an educational analysis, not an official ATLAS measurement.
