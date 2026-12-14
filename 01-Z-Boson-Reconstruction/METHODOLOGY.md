@@ -18,7 +18,7 @@ The intended workflow is:
 6. Normalise simulated contributions and compare with data.
 7. Fit the resonance and assess the stability of the fitted parameters.
 
-This is a description of the analysis workflow, not a verified cutflow. The exact numerical cuts for the ordinary Z reconstruction must be recovered from its original source snapshot. The supplied high-mass modification must not be substituted for that snapshot.
+This is a description of the analysis workflow, not a verified cutflow. The ordinary-Z selector is now archived in [recovered-selection](code/recovered-selection/README.md). Its historical event-level execution is not independently established. The supplied high-mass modification must not be substituted for that snapshot.
 
 ## 3. Kinematic observables
 
@@ -105,19 +105,20 @@ Bins with zero predicted yield require special treatment. Ratios close to unity 
 
 ## 7. Resonance fitting and validation
 
-The supplied analysis outputs include Gaussian, Voigt, shifted Monte Carlo template and fixed-background fits. Separate electron and muon channel results and stability variations are available outside the repository.
+The supplied analysis outputs include Gaussian, Voigt, shifted Monte Carlo template and fixed-background fits. Separate electron and muon channel results and stability variations are archived in [results](results/README.md).
 
-The next stage will archive the fit results and evaluate goodness of fit, fit-range dependence, background normalization and rebinning. Numerical minimizer convergence alone does not establish model adequacy. Statistical fit errors are not complete measurement uncertainties.
+The histogram fits have been rerun and their results and stability tests are documented in [VALIDATION.md](VALIDATION.md). Numerical minimizer convergence alone does not establish model adequacy. Statistical fit errors are not complete measurement uncertainties.
 
 ## 8. Reproducibility checklist
 
-- [ ] Recover the ordinary Z-region event-selection source code.
-- [ ] Archive the original upstream revision and applicable license.
+- [x] Recover the ordinary Z-region event-selection source code.
+- [x] Archive the original upstream revision and applicable license.
 - [ ] Document ROOT version, input paths and run commands.
 - [ ] Verify sample cross sections, generator sums of weights and luminosity.
-- [ ] Recover the fit macros and input histograms.
+- [x] Recover template macros and input histograms; reconstruct missing analytical macros.
 - [ ] Investigate plots with no visible entries before interpreting them.
-- [ ] Reproduce the distributions and compare fit outputs with the archived results.
+- [x] Rerun histogram fits and compare numerical outputs with archived results.
+- [ ] Independently rerun original event selection and regenerate histograms.
 
 No numerical selection thresholds or cutflow counts are asserted here without the corresponding source evidence.
 
