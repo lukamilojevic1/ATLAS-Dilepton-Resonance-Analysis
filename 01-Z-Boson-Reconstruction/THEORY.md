@@ -118,9 +118,9 @@ $$
 
 Close to the resonance, $\hat s-M_Z^2=(m-M_Z)(m+M_Z)\simeq 2M_Z(m-M_Z)$, yielding the familiar approximate Lorentzian in mass. The natural width and mean lifetime obey $\tau=\hbar/\Gamma_Z$. Using the historical width input $\Gamma_Z=2.4952\,\mathrm{GeV}$ and $\hbar\simeq6.5821\times10^{-25}\,\mathrm{GeV\,s}$ gives
 
-$
+$$
 \tau\simeq2.64\times10^{-25}\,\mathrm{s}.
-$
+$$
 
 The mass parameter depends on the line-shape convention. The historical LEP reference used by this project is $91.1876\,\mathrm{GeV}$ [1,2]; it must not be equated automatically with the maximum of a reconstructed histogram or with a fixed-width pole mass.
 
