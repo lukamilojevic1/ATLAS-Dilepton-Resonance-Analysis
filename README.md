@@ -68,4 +68,4 @@ This project is not an official ATLAS Collaboration analysis.
 
 ## 7. Project Status
 
-Part I: histogram-level numerical reproduction completed, including the 18-case Voigt audit and standalone reconstruction. Event-level reproduction and a complete uncertainty budget remain outstanding. Part II: initial scope and organization established; historical high-mass inputs and results are not yet archived.
+Part I: histogram-level numerical reproduction completed, including the 18-case Voigt audit and standalone reconstruction. Event-level reproduction and a complete uncertainty budget remain outstanding. Part II: original high-mass histograms, code, figures and numerical outputs archived. Six histogram-level statistical procedures reproduced; all nine CSV and ten PNG pairs match exactly. See [validation](02-ZPrime-Resonance-Search/VALIDATION.md) and [scientific discussion](02-ZPrime-Resonance-Search/DISCUSSION.md). Raw-event reproduction and a complete systematic uncertainty treatment remain outstanding.
