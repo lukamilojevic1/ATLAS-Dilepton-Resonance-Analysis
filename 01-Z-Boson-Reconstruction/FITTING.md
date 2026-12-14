@@ -2,7 +2,7 @@
 
 ## 1. Objective and provenance
 
-The objective is to investigate how different descriptions of the reconstructed dilepton mass spectrum affect the fitted Z mass parameter. The figures and numerical outputs are from the supplied educational analysis of ATLAS Open Data at 13 TeV. This chapter documents those outputs, not a new fit performed during documentation. Three original template fit macros and their input histogram backup have now been recovered. See [execution instructions](code/fitting/README.md); independent execution remains outstanding. Gaussian and Voigt original commands remain missing.
+The objective is to investigate how different descriptions of the reconstructed dilepton mass spectrum affect the fitted Z mass parameter. The figures and numerical outputs are from the supplied educational analysis of ATLAS Open Data at 13 TeV. This chapter documents those outputs, not a new fit performed during documentation. Three original template fit macros and their input histogram backup have now been recovered. See [execution instructions](code/fitting/README.md); the author executed all three macros and the text reports match the originals byte-for-byte (matching Git blob IDs). Gaussian and Voigt original commands remain missing.
 
 All quoted parameter uncertainties below are statistical fit errors only. The historical reference mass used in the supplied template analysis is 91.1876 GeV.
 
@@ -51,7 +51,7 @@ In the supplied fit, the natural width was fixed at 2.495200 GeV. The reported d
 
 ![Voigt fit](figures/fit_Z_voigt.png)
 
-The fitted mass parameter is 91.007940 ± 0.003585 GeV and the reported chi-square per degree of freedom is 4526.949/9 = 502.994. Although the reported fit statistic is smaller than for the Gaussian fit, the model still describes the data poorly under the assumed uncertainties. The exact background parameterization must be checked in the macro. Radiative effects, acceptance and detector response are possible sources of mismodelling, not causes established by this study.
+The fitted mass parameter is 91.007940 ± 0.003585 GeV and the reported chi-square per degree of freedom is 4526.949/9 = 502.994. Although the reported fit statistic is smaller than for the Gaussian fit, the model still describes the data poorly under the assumed uncertainties. The later [Voigt audit](VOIGT_AUDIT.md) reproduced the historical result using an exponentially tilted signal with constant background and bin averaging; the exact original source remains unknown. Radiative effects, acceptance and detector response are possible sources of mismodelling, not causes established by this study.
 
 ## 4. Shifted Monte Carlo template
 
@@ -156,15 +156,9 @@ A different objective, such as a binned Poisson likelihood, may be required depe
 
 The reported muon template fit has the smallest reduced chi-square of these examples, but the fits do not necessarily use identical data, binning or fit ranges. Reduced chi-square alone is not a formal model-selection test across these different samples. None of these results is established as a precision Z mass measurement. The small fit errors must not be confused with total experimental uncertainties.
 
-## 9. Next validation steps
+## 9. Validation status and limitations
 
-- Archive recovered inputs and recover or reconstruct the missing Gaussian and Voigt commands.
-- Verify the model definitions, normalization, fit constraints and statistical objective.
-- Archive the numerical fit logs, covariance information and ROOT outputs.
-- Check the detector calibration, radiative effects and Monte Carlo statistical uncertainty.
-- Repeat the fits independently and evaluate goodness of fit consistently.
-
-Reconstruction of the known Z resonance is an educational benchmark; it does not establish the validity of the high-mass Z-prime search.
+The recovered inputs and fit macros are archived, and the histogram-level fits have been rerun. See [VALIDATION.md](VALIDATION.md) and [VOIGT_AUDIT.md](VOIGT_AUDIT.md). Outstanding work includes event-level reproduction, independent ROOT object inspection, sample metadata verification and a complete uncertainty budget. Reconstruction of the known Z resonance is an educational benchmark, not validation of the high-mass search.
 
 ## Sources
 
@@ -178,4 +172,4 @@ Independent educational analysis; not an official ATLAS measurement.
 
 ## Analytical fitting revision (v2)
 
-The original Gaussian and Voigt logs and figures remain archived unchanged. New project-specific implementations with documented fit windows, residual diagnostics, covariance reporting and range scans are available in [code/fitting](code/fitting/ANALYTIC_V2.md). They have not yet been executed or numerically validated; the historical values above are not v2 results.
+The original Gaussian and Voigt logs and figures remain archived unchanged. New project-specific implementations with documented fit windows, residual diagnostics, covariance reporting and range scans are available in [code/fitting](code/fitting/ANALYTIC_V2.md). Both v2 macros were executed. The additive Voigt v2 is an intermediate hypothesis; the later standalone reconstruction reproduces the historical mass within 0.874 keV. Historical outputs remain distinct from rerun results.
