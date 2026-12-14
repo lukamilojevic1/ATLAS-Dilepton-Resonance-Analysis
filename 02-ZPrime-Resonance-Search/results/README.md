@@ -1,6 +1,6 @@
 # Historical numerical results
 
-The ten CSV files in this directory were recovered from the author's supplied files and archived without changing their numerical contents. They are historical outputs, not a new ROOT execution.
+The eleven CSV files in this directory were recovered from the author's supplied files and archived without changing their numerical contents. They are historical outputs, not a new ROOT execution.
 
 ## Dielectron candidate
 
@@ -40,7 +40,9 @@ $$
 \widehat p_{\mathrm{global}}=\frac{2496}{500000}=0.004992.
 $$
 
-Source: [global result](ZPrime_global_result.csv) and [50-bin scan](ZPrime_global_scan.csv). The [multiscale scan](ZPrime_multiscale_scan.csv) is also archived; its global toy summary is not yet recovered. The global calculation is conditional on a fixed candidate-excluded background and is not a fully calibrated discovery test.
+Source: [global result](ZPrime_global_result.csv) and [50-bin scan](ZPrime_global_scan.csv). ## Multiscale global search
+
+The recovered [multiscale summary](ZPrime_multiscale_result.csv) and [194-window scan](ZPrime_multiscale_scan.csv) identify the same 50 GeV candidate window. The historical run records 5873 exceedances in 500000 toys (seed 526448), giving $p_{\mathrm{global}}=5873/500000=0.011746$, with Wilson 95% interval [0.0114510926254, 0.0120484097475]. The approximate two-channel probability is 0.023354031484. The global calculation is conditional on a fixed candidate-excluded background and is not a fully calibrated discovery test.
 
 ## Simplified combined counting CLs
 
@@ -55,4 +57,4 @@ Source: [CLs limits](ZPrime_CLs95_limits.csv) and [channel FWHM statistics](ZPri
 
 ## Outstanding checks
 
-Original ROOT input histograms, original graphical outputs, multiscale toy summary and independent reruns remain outstanding. Event records and CSVs provide evidence of historical output, not independent validation of the event reconstruction. See [statistical methods](../STATISTICS.md).
+Original ROOT input histograms, original graphical outputs, independent reruns remain outstanding. Event records and CSVs provide evidence of historical output, not independent validation of the event reconstruction. See [statistical methods](../STATISTICS.md).
