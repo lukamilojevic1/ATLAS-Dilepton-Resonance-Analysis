@@ -1,7 +1,7 @@
 # Numerical validation — 14 December 2026
 
 ## Scope and evidence
-The author ran the five ROOT macros on the recovered input histograms in Ubuntu 26.04 x86_64. The execution logs and supplied ZBoson_Validation.tar.gz were inspected after the run. The archive contains 24 files: 10 PNG images (readability verified), 7 ROOT files (magic headers verified), 5 TXT reports and 2 CSV scans. ROOT object internals were not independently inspected. This is reproduction from archived histograms, not an independent rerun of event selection from original ntuples.
+I ran the five ROOT macros on the recovered input histograms using Ubuntu 26.04 (x86_64). After execution, I inspected the execution logs and the contents of ZBoson_Validation.tar.gz. The archive contains 24 files: 10 PNG images (readability verified), 7 ROOT files (magic headers verified), 5 TXT reports and 2 CSV scans. ROOT object internals were not independently inspected. This validation reproduces the analysis from archived histograms rather than independently rerunning the event selection from the original ntuples.
 
 The three template reports (confirmed by matching Git blob IDs) are byte-for-byte identical to their historical counterparts in [results](results/README.md), including the 12 stability configurations. The new analytical macros completed with status 0, valid fit flag 1 and covariance status 3 for all six range choices. PNG export initially failed because libjpeg.so.8 and libtiff.so.6 were missing; installing libjpeg-turbo8 and libtiff6 resolved the observed export failure.
 
