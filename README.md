@@ -2,7 +2,7 @@
 
 *From Standard Model Z boson reconstruction to exploratory searches for high-mass Z′ resonances.*
 
-**Author:** Luka Milojević
+**Author:** Luka Milojevic
 
 **Field:** Experimental Particle Physics
 
