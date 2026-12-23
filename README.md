@@ -54,7 +54,7 @@ The central objective is to investigate dilepton invariant mass distributions, b
 
 ## 5. Scientific Integrity
 
-This project is an independent educational investigation based on publicly available ATLAS data and adapted analysis software. AI-assisted programming and documentation are used as supporting tools.
+This project is an independent educational investigation based on publicly available ATLAS data and adapted analysis software. AI tools were used solely to assist with programming. The research documentation was written independently by the author.
 
 Preliminary statistical deviations are not interpreted as evidence of a new particle without independent validation and a comprehensive treatment of uncertainties.
 
